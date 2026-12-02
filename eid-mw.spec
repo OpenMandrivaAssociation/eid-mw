@@ -10,6 +10,7 @@ License:        LGPLv3
 Group:          Networking/Other
 URL:            https://github.com/Fedict/eid-mw
 Source0:		https://dist.eid.belgium.be/continuous/sources/%{name}-%{version}-v%{version}.tar.gz
+Patch0:		eid-mw-5.1.31-openssl4.patch
 #Source100:	%{name}.rpmlintrc
 BuildRequires:	automake
 BuildRequires:	libtool-base
